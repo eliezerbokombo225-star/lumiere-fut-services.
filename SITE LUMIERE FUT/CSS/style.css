@@ -1,0 +1,255 @@
+/* Palette Générale & Typographie */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght=300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d0f12;
+    color: #f8f9fa;
+    overflow-x: hidden;
+}
+
+/* Navbar Premium */
+.navbar-premium {
+    background-color: rgba(13, 15, 18, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #ffd700;
+}
+.navbar-brand-logo {
+    max-height: 42px;
+    width: auto;
+    border-radius: 10px;
+    object-fit: contain;
+    background-color: transparent;
+}
+.nav-link {
+    color: #ffffff !important;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+.nav-link:hover, .nav-link.active {
+    color: #ffd700 !important;
+    border-bottom: 2px solid #ffd700;
+}
+
+/* ==========================================================================
+   CARROUSEL & EN-TÊTES (HERO SECTIONS) - CORRIGÉ
+   ========================================================================== */
+.carousel-item {
+    height: 85vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Sécurité technique : Force les balises <img> du carrousel à respecter les 85vh */
+.carousel-item img {
+    height: 85vh !important;
+    width: 100%;
+    object-fit: cover;
+}
+
+.hero-header {
+    height: 45vh;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+/* CORRECTION : Renommé en .carousel-overlay pour matcher parfaitement ton code HTML */
+.carousel-overlay, .hero-overlay {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: linear-gradient(rgba(13, 15, 18, 0.4), rgba(13, 15, 18, 0.85));
+    z-index: 1; /* Se place sous le texte */
+}
+
+/* Force les textes à passer au-dessus de l'overlay */
+.carousel-caption {
+    z-index: 2;
+}
+
+.hero-caption-box {
+    background: rgba(13, 15, 18, 0.75);
+    border-left: 5px solid #ffd700;
+    padding: 2.5rem;
+    border-radius: 0 15px 15px 0;
+    backdrop-filter: blur(5px);
+}
+
+/* Sections & Cartes */
+.section-dark { background-color: #0d0f12; }
+.section-light { background-color: #16191e; }
+
+.card-premium {
+    background-color: #1a1e24;
+    border: 1px solid #2d333f;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+}
+.card-premium:hover {
+    transform: translateY(-10px);
+    border-color: #ffd700;
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.1);
+}
+
+.contact-hero {
+    background-position: center;
+    background-size: cover;
+    min-height: 320px;
+}
+
+.contact-card {
+    background: rgba(13, 15, 18, 0.94);
+    border: 1px solid rgba(255, 215, 0, 0.18);
+}
+
+.contact-info-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+}
+
+.form-control.bg-dark {
+    background-color: #11131a !important;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.2);
+    border-color: #ffd700 !important;
+}
+
+/* Galerie Réalisations Extrême */
+.gallery-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.gallery-img {
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    height: 300px;
+    object-fit: cover;
+}
+.gallery-overlay-advanced {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(13, 15, 18, 0.9);
+    opacity: 0;
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid #ffd700;
+    border-radius: 12px;
+}
+.gallery-container:hover .gallery-img { transform: scale(1.15); }
+.gallery-container:hover .gallery-overlay-advanced { opacity: 1; }
+
+.gallery-item {
+    min-height: 260px;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    position: relative;
+}
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+.gallery-overlay span {
+    padding: 0 0.75rem;
+    text-align: center;
+    line-height: 1.3;
+}
+
+/* Boutons */
+.btn-gold {
+    background-color: #ffd700;
+    color: #0d0f12;
+    font-weight: 600;
+    border: 2px solid #ffd700;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: transparent;
+    color: #ffd700;
+}
+.btn-outline-gold {
+    background-color: transparent;
+    color: #ffd700;
+    border: 2px solid #ffd700;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-outline-gold:hover {
+    background-color: #ffd700;
+    color: #0d0f12;
+}
+
+/* Footer Monumental */
+.footer-grandioz {
+    background-color: #050608;
+    border-top: 4px solid #ffd700;
+    color: #a0a5b0;
+}
+
+/* Image responsive pour la section À propos */
+.about-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.footer-title {
+    color: #ffffff;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 10px;
+}
+.footer-title::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: 0; width: 40px; height: 3px;
+    background-color: #ffd700;
+}
+.footer-link {
+    color: #a0a5b0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.footer-link:hover {
+    color: #ffd700;
+    transform: translateX(5px);
+}
+.social-icon-btn {
+    width: 45px; height: 45px;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 50%; background: #16191e; color: #ffffff;
+    margin-right: 10px; transition: all 0.3s ease;
+    text-decoration: none; border: 1px solid #2d333f;
+}
+.social-icon-btn:hover {
+    background: #ffd700; color: #0d0f12;
+    transform: rotate(360deg); 
+}

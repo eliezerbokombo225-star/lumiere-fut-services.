@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - La Lumière Fut Services</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning d-flex align-items-center" href="index.html">
+                <img src="IMG/LOGO.png" alt="Logo La Lumière Fut Services" class="navbar-brand-logo me-2">
+                <span class="d-inline-block">LA LUMIERE FUT SERVICES</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="qui-sommes-nous.html">Qui Sommes-Nous</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="realisations.html">Réalisations</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-white text-center py-5 contact-hero" style="background: linear-gradient(rgba(13,15,18,0.65), rgba(13,15,18,0.65)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200') center/cover;">
+        <div class="container">
+            <p class="text-warning text-uppercase small mb-3 fw-semibold">Contact & Devis</p>
+            <h1 class="display-5 fw-bold mb-3">Parlez à nos experts en énergie et électricité</h1>
+            <p class="lead mb-0">Envoyez votre demande, nous revenons vers vous rapidement avec une solution fiable et durable.</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <div class="card card-premium contact-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="contact-info-icon bg-warning text-dark me-3">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1 text-white">Adresse</h5>
+                                    <p class="small text-secondary mb-0">Barumbu, Kinshasa, RDC</p>
+                                </div>
+                            </div>
+                            <p class="small text-secondary">Visitez-nous ou demandez un rendez-vous pour une étude sur site.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-premium contact-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="contact-info-icon bg-warning text-dark me-3">
+                                    <i class="bi bi-envelope-open-fill"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1 text-white">Email</h5>
+                                    <p class="small text-secondary mb-0"><a href="mailto:lumierefutservices@gmail.com" class="text-white text-decoration-none">lumierefutservices@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <p class="small text-secondary">Pour un devis détaillé ou une demande technique, écrivez-nous.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-premium contact-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="contact-info-icon bg-warning text-dark me-3">
+                                    <i class="bi bi-telephone-fill"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-1 text-white">Téléphone</h5>
+                                    <p class="small text-secondary mb-0"><a href="tel:+243892549478" class="text-white text-decoration-none">+243 892 549 478</a></p>
+                                </div>
+                            </div>
+                            <p class="small text-secondary">Disponible 24h/24 pour les urgences et les interventions rapides.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-5 align-items-start">
+                <div class="col-lg-6">
+                    <div class="card card-premium border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h2 class="fw-bold mb-4">Envoyez-nous un message</h2>
+                            <form id="contactForm" class="needs-validation" novalidate>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Nom complet</label>
+                                    <input type="text" class="form-control form-control-lg bg-dark text-white border-0" id="name" required placeholder="Jean Dupont">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Adresse email</label>
+                                    <input type="email" class="form-control form-control-lg bg-dark text-white border-0" id="email" required placeholder="jean@exemple.com">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Votre projet / demande</label>
+                                    <textarea class="form-control form-control-lg bg-dark text-white border-0" id="message" rows="6" required placeholder="Décrivez votre besoin..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-warning w-100 fw-bold py-2">Envoyer la demande</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-premium border-0 shadow-sm overflow-hidden">
+                        <div class="card-body p-4">
+                            <h2 class="fw-bold mb-4">Notre localisation</h2>
+                            <p class="text-secondary mb-4">Retrouvez-nous à Kinshasa pour une réponse rapide et une étude personnalisée de votre site.</p>
+                        </div>
+                        <div class="ratio ratio-4x3">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.52431713063!2d15.312222!3d-4.321111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMTknMTYuMCJTIDE1wrAxOCc0NC4wIkU!5e0!3m2!1sfr!2scd!4v1700000000000!5m2!1sfr!2scd" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-extraordinaire pt-5 pb-3">
+    <div class="container pt-3">
+        <div class="row g-4 justify-content-between">
+            
+            <div class="col-lg-4 col-md-6 col-footer-box">
+                <h4 class="text-warning fw-bold text-uppercase mb-3 tracking-wide">
+                    <i class="bi bi-lightning-charge-fill text-warning"></i> LA LUMIÈRE FUT
+                </h4>
+                <p class="small lh-lg mb-4 text-secondary">
+                    Entreprise générale d'électricité et d'ingénierie énergétique en République Démocratique du Congo. Nous concevons et réalisons des infrastructures sécurisées, durables et innovantes pour les professionnels et les particuliers.
+                </p>
+                <div class="mb-3">
+                    <span class="small text-white d-block mb-2 fw-semibold text-uppercase tracking-wider">Suivez notre actualité :</span>
+                    <div class="social-grid-premium">
+                        <a href="https://facebook.com" target="_blank" class="social-neon-btn facebook" title="Suivez-nous sur Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-neon-btn linkedin" title="Rejoignez notre réseau LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-neon-btn instagram" title="Découvrez nos chantiers sur Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://x.com" target="_blank" class="social-neon-btn twitter" title="Suivez nos alertes sur X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://wa.me/243892549478" target="_blank" class="social-neon-btn whatsapp" title="Discutez avec un expert sur WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-2 col-md-3 col-footer-box">
+                <h5 class="footer-headline">Navigation</h5>
+                <ul class="list-unstyled d-flex flex-column gap-2 small">
+                    <li><a href="index.html" class="footer-interactive-link"><i class="bi bi-chevron-right"></i>Accueil du site</a></li>
+                    <li><a href="qui-sommes-nous.html" class="footer-interactive-link"><i class="bi bi-chevron-right"></i>Qui Sommes-Nous</a></li>
+                    <li><a href="services.html" class="footer-interactive-link"><i class="bi bi-chevron-right"></i>Nos Services</a></li>
+                    <li><a href="realisations.html" class="footer-interactive-link"><i class="bi bi-chevron-right"></i>Nos Réalisations</a></li>
+                    <li><a href="contact.html" class="footer-interactive-link"><i class="bi bi-chevron-right"></i>Contact & Devis</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-lg-3 col-md-3 col-footer-box">
+                <h5 class="footer-headline">Nos Expertises</h5>
+                <ul class="list-unstyled d-flex flex-column gap-2 small text-secondary">
+                    <li><a href="services.html" class="footer-interactive-link"><i class="bi bi-lightning-fill"></i>Installations Industrielles</a></li>
+                    <li><a href="services.html" class="footer-interactive-link"><i class="bi bi-sun-fill"></i>Énergie Solaire Hybride</a></li>
+                    <li><a href="services.html" class="footer-interactive-link"><i class="bi bi-building-fill"></i>Tableaux Électriques & TGBT</a></li>
+                    <li><a href="services.html" class="footer-interactive-link"><i class="bi bi-lightbulb-fill"></i>Éclairage Public & Privé</a></li>
+                    <li><a href="services.html" class="footer-interactive-link"><i class="bi bi-shield-fill-check"></i>Maintenance & Conformité</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-footer-box">
+                <h5 class="footer-headline">Contact d'Affaires</h5>
+                
+                <div class="contact-meta-item">
+                    <div class="contact-meta-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div class="contact-meta-text small">
+                        <span class="d-block text-white fw-semibold">Siège Social</span>
+                        Barumbu, Kinshasa, RDC
+                    </div>
+                </div>
+
+                <div class="contact-meta-item">
+                    <div class="contact-meta-icon"><i class="bi bi-envelope-open-fill"></i></div>
+                    <div class="contact-meta-text small">
+                        <span class="d-block text-white fw-semibold">Support Technique</span>
+                        <a href="mailto:lumièrefutservices@gmail.com">lumièrefutservices.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-meta-item">
+                    <div class="contact-meta-icon"><i class="bi bi-telephone-fill"></i></div>
+                    <div class="contact-meta-text small">
+                        
+                        <a href="https://wa.me/+243892549478" class="text-warning fw-bold">+243 892549478</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary my-4 opacity-25">
+
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start small text-secondary">
+                © 2026 <span class="text-white fw-semibold">LA LUMIÈRE FUT SERVICES</span>. Tous droits réservés. Développé selon les standards technologiques.
+            </div>
+            <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                <div class="badge-status-footer shadow-sm">
+                    <div class="pulse-dot"></div>
+                    <span class="text-white small">Interventions d'Urgence actives 24h/24</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
